@@ -1,0 +1,31 @@
+body {
+  background-color: #000;
+  color: #0f0;
+  font-family: monospace;
+  padding: 20px;
+}
+#decoder-container {
+  max-width: 600px;
+  margin: auto;
+}
+textarea, select, button {
+
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  background: #111;
+  color: #0f0;
+  border: 1px solid #0f0;
+ padding: 10px;
+}
+button {
+  cursor: pointer;
+}
+pre {
+  background: #111;
+  padding: 10px;
+  overflow-x: auto;
+  border: 1px solid #0f0;
+}
+
+
